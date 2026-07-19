@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Discover premium cuts, gourmet dishes and a culinary experience designed for true meat lovers."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--=============== CANONICAL ===============-->
+    <link rel="canonical" href="https://waroengsteak.com/" />
+
+    <!--=============== PRECONNECT ===============-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <!--=============== GOOGLE FONTS ===============-->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+
+    <!--=============== FAVICON ===============-->
+    <link
+      rel="shortcut icon"
+      href="assets/img/favicon.png"
+      type="image/x-icon"
+    />
+
+    <!--=============== REMIXICONS - Insert link for icons ===============-->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    />
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>Steakhouse Restaurant - Waroeng Steak</title>
+
+    <!--=============== OPEN GRAPH (SEO) ===============-->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Steakhouse Restaurant - Waroeng Steak" />
+    <meta property="og:description" content="Discover premium cuts, gourmet dishes and a culinary experience designed for true meat lovers." />
+    <meta property="og:image" content="https://waroengsteak.com/assets/img/about-img.webp" />
+    <meta property="og:url" content="https://waroengsteak.com/" />
+    <meta property="og:site_name" content="Waroeng Steak" />
+
+    <!--=============== TWITTER CARDS (SEO) ===============-->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Steakhouse Restaurant - Waroeng Steak" />
+    <meta name="twitter:description" content="Discover premium cuts, gourmet dishes and a culinary experience designed for true meat lovers." />
+    <meta name="twitter:image" content="https://waroengsteak.com/assets/img/about-img.webp" />
+
+    <!--=============== STRUCTURED DATA (JSON-LD) ===============-->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Waroeng Steak",
+      "image": "https://waroengsteak.com/assets/img/about-img.webp",
+      "url": "https://waroengsteak.com/",
+      "telephone": "+6281234567890",
+      "priceRange": "$$",
+      "menu": "https://waroengsteak.com/#menu",
+      "servesCuisine": "Steakhouse",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jl. Insinyur H. Juanda No.189",
+        "addressLocality": "Bekasi",
+        "addressRegion": "Jawa Barat",
+        "postalCode": "17111",
+        "addressCountry": "ID"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -6.242228593632083,
+        "longitude": 106.96399449258679
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:00",
+          "closes": "23:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/",
+        "https://www.facebook.com/",
+        "https://www.tiktok.com/"
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <!--==================== HEADER & NAV ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="/" class="nav__logo">WaroengSteak</a>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="#home" class="nav__link active-link">Home</a></li>
+            <li><a href="#about" class="nav__link">About Us</a></li>
+            <li><a href="#menu" class="nav__link">Menu</a></li>
+            <li><a href="#events" class="nav__link">Events</a></li>
+            <li><a href="#contact" class="nav__link">Contact</a></li>
+            <li><a href="#reservation" class="nav__link">Reservation</a></li>
+          </ul>
+
+          <button class="nav__close" id="nav-close" aria-label="close menu">
+            <i class="ri-close-large-line"></i>
+          </button>
+        </div>
+        <button class="nav__toggle" id="nav-toggle" aria-label="open menu">
+          <i class="ri-menu-line"></i>
+        </button>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <!--==================== HOME SECTION ====================-->
+      <section class="home section" id="home">
+        <div class="home__container container grid">
+          <div class="home__data">
+            <h1 class="home__title">
+              Kelezatan Premium <br />
+              Di Setiap Potongan <br />
+              Daging Pilihan
+            </h1>
+            <a href="#reservation" class="home__button button"
+              >Reservasi Tempat</a
+            >
+          </div>
+
+          <div class="home__images">
+            <img
+              src="assets/img/home-salt.webp"
+              alt="Spilled sea salt crystals"
+              class="home__salt-2"
+              width="450"
+              height="427"
+            />
+            <img
+              src="assets/img/home-salt.webp"
+              alt="Spilled sea salt grains"
+              class="home__salt-1"
+              width="450"
+              height="427"
+            />
+            <img
+              src="assets/img/home-pepper.webp"
+              alt="Whole black peppercorns"
+              class="home__pepper"
+              width="450"
+              height="392"
+            />
+            <img
+              src="assets/img/home-tomato.webp"
+              alt="Slices of fresh red tomato"
+              class="home__tomato"
+              width="450"
+              height="380"
+            />
+            <img
+              src="assets/img/home-rosemary-1.webp"
+              alt="Rosemary sprig leaf"
+              class="home__rosemary-1"
+              width="450"
+              height="287"
+            />
+            <img
+              src="assets/img/home-onion.webp"
+              alt="Fresh sliced onion"
+              class="home__onion"
+              width="450"
+              height="535"
+            />
+            <img
+              src="assets/img/home-spoon.webp"
+              alt="Wooden kitchen spoon"
+              class="home__spoon"
+              width="450"
+              height="1067"
+            />
+            <img
+              src="assets/img/home-rosemary-2.webp"
+              alt="Fresh rosemary leaves"
+              class="home__rosemary-2"
+              width="450"
+              height="350"
+            />
+            <img
+              src="assets/img/home-frying-pan.webp"
+              alt="Hot frying pan with grilled steak"
+              class="home__fryingpan"
+              width="1000"
+              height="986"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!--==================== ABOUT SECTION ====================-->
+      <section class="about section" id="about">
+        <div class="about__container container grid">
+          <img
+            src="assets/img/about-flour.webp"
+            alt="Flour powder background decoration"
+            class="about__flour"
+            width="600"
+            height="894"
+            loading="lazy"
+          />
+          <img
+            src="assets/img/about-img.webp"
+            alt="Waroeng Steak restaurant dining room interior"
+            class="about__img"
+            width="800"
+            height="800"
+            loading="lazy"
+          />
+
+          <div class="about__data">
+            <span class="section__subtitle">Discover</span>
+            <h2 class="section__title">WAROENG STEAK</h2>
+            <p class="about__description">
+              Nikmati kelezatan steak premium dengan suasana hangat yang
+              berkelas. Mulai dari momen makan malam romantis, obrolan bisnis
+              santai, hingga selebrasi hangat bersama keluarga, kami selalu
+              berkomitmen menghadirkan layanan terbaik demi menciptakan
+              petualangan rasa yang istimewa.
+            </p>
+
+            <a href="#menu" class="button__link" aria-label="check our menu">
+              Lihat Menu Spesial
+              <i class="ri-arrow-right-line"></i>
+            </a>
+
+            <img
+              src="assets/img/about-rosemary.webp"
+              alt="Rosemary sprig leaf decoration"
+              class="about__rosemary"
+              width="600"
+              height="707"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!--==================== MENU SECTION ====================-->
+      <section class="menu section" id="menu">
+        <div class="menu__container container grid">
+          <div class="menu__header">
+            <div>
+              <span class="section__subtitle">Special</span>
+              <h2 class="section__title">MENU POPULER</h2>
+            </div>
+
+            <p class="menu__description">
+              Sulit rasanya nolak kelezatan seporsi steak premium dan kentang
+              goreng renyah yang dimasak dengan sepenuh hati. Nggak perlu ragu,
+              chef kami selalu mengolah daging pilihan dengan teknik terbaik
+              demi menjaga kualitasnya. Konsep open kitchen di resto kami jadi
+              bukti komitmen ini.
+            </p>
+          </div>
+
+          <div class="menu__content">
+            <article class="menu__card">
+              <div class="menu__images">
+                <img
+                  src="assets/img/menu-dish-1.webp"
+                  alt="Bruschetta toasted bread with egg"
+                  class="menu__dish-1"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/img/menu-rosemary.webp"
+                  alt="Rosemary sprig"
+                  class="menu__rosemary"
+                  width="450"
+                  height="598"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/img/menu-flour.webp"
+                  alt="Flour powder sprinkle"
+                  class="menu__flour-1"
+                  width="450"
+                  height="427"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="menu__info">
+                <h3 class="menu__name">Bruschetta</h3>
+                <p class="menu__summary">
+                  Yuk buka selera pake roti panggang anget bertoping telur.
+                </p>
+              </div>
+            </article>
+
+            <article class="menu__card">
+              <div class="menu__images">
+                <img
+                  src="assets/img/menu-dish-2.webp"
+                  alt="Juicy grilled beef tenderloin steak with potatoes"
+                  class="menu__dish-2"
+                  width="600"
+                  height="613"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/img/menu-flour.webp"
+                  alt="Flour powder sprinkle"
+                  class="menu__flour-2"
+                  width="450"
+                  height="427"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/img/menu-pepper.webp"
+                  alt="Black pepper seasoning"
+                  class="menu__pepper"
+                  width="450"
+                  height="392"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="menu__info">
+                <h3 class="menu__name">Menu Utama</h3>
+                <p class="menu__summary">
+                  Steak juicy yang baru banget dipanggang ini siap manjain lidah
+                  kamu.
+                </p>
+              </div>
+            </article>
+
+            <article class="menu__card">
+              <div class="menu__images">
+                <img
+                  src="assets/img/menu-dish-3.webp"
+                  alt="Healthy vegetable salad with sliced beef"
+                  class="menu__dish-3"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/img/menu-flour.webp"
+                  alt="Flour powder sprinkle"
+                  class="menu__flour-3"
+                  width="450"
+                  height="427"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/img/menu-tomato.webp"
+                  alt="Tomato seasoning"
+                  class="menu__tomato"
+                  width="450"
+                  height="380"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="menu__info">
+                <h3 class="menu__name">Salad Menu</h3>
+                <p class="menu__summary">
+                  Makin lengkap, yuk temani steak pake salad sehat plus irisan
+                  daging.
+                </p>
+              </div>
+            </article>
+
+            <article class="menu__card">
+              <div class="menu__images">
+                <img
+                  src="assets/img/menu-dish-4.webp"
+                  alt="Sweet chocolate cake dessert"
+                  class="menu__dish-4"
+                  width="734"
+                  height="600"
+                  loading="lazy"
+                />
+                <img
+                  src="assets/img/menu-flour.webp"
+                  alt="Flour powder sprinkle"
+                  class="menu__flour-4"
+                  width="450"
+                  height="427"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="menu__info">
+                <h3 class="menu__name">Dessert</h3>
+                <p class="menu__summary">
+                  Tutup sesi makan kamu pake kue manis buat penyegar lidah ini,
+                  yuk!
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== EVENTS SECTION ====================-->
+      <section class="events section" id="events">
+        <div class="events__container container grid">
+          <img
+            src="assets/img/event-flour.webp"
+            alt="Flour background decoration"
+            class="events__flour"
+            width="600"
+            height="894"
+            loading="lazy"
+          />
+          <img
+            src="assets/img/event-img.webp"
+            alt="Friends gathering at Waroeng Steak outdoor BBQ party"
+            class="events__img"
+            width="800"
+            height="800"
+            loading="lazy"
+          />
+
+          <div class="events__data">
+            <span class="section__subtitle">Discover</span>
+            <h2 class="section__title">Upcoming Event</h2>
+
+            <p class="events__description">
+              Bukan sekadar makan steak paling enak, di sini kamu bisa sekalian
+              asyik nongkrong reuni bareng sahabat sambil menikmati menu terbaik
+              kami.
+            </p>
+
+            <div class="events__info">
+              <h3 class="events__name">Smokey BBQ Party</h3>
+              <p class="events__detail">
+                26 Agustus 2026 • Makan Siang • Santai
+              </p>
+            </div>
+
+            <a href="https://www.instagram.com/" class="button__link"
+              >Lihat Instagram Kami
+              <i class="ri-arrow-right-line"></i>
+            </a>
+
+            <img
+              src="assets/img/event-spoon.webp"
+              alt="Wooden event spoon decoration"
+              class="events__spoon"
+              width="500"
+              height="160"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!--==================== INGREDIENTS SECTION ====================-->
+      <section class="ingredients section">
+        <div class="ingredients__container container grid">
+          <div class="ingredients__data">
+            <span class="section__subtitle">Discover</span>
+            <h2 class="section__title">Bahan Premium</h2>
+
+            <p class="ingredients__description">
+              Bagi kami, rasa nomor satu dimulai dari pemilihan bahan yang gak
+              main-main demi rasa steak yang lezat and otentik. Kualitas rasa
+              premium ini selalu terjaga karena kami super teliti meracik setiap
+              menu dengan sepenuh hati. Pengalaman rasa sedetail ini yang jarang
+              banget bakal kamu temuin di resto lain.
+            </p>
+          </div>
+
+          <div class="ingredients__images">
+            <img
+              src="assets/img/ingredient-8.webp"
+              alt="Fresh garlic bulbs"
+              class="ingredients__img-8"
+              width="345"
+              height="332"
+              loading="lazy"
+            />
+            <img
+              src="assets/img/ingredient-7.webp"
+              alt="Red chili pepper"
+              class="ingredients__img-7"
+              width="260"
+              height="251"
+              loading="lazy"
+            />
+            <img
+              src="assets/img/ingredient-6.webp"
+              alt="White onion"
+              class="ingredients__img-6"
+              width="260"
+              height="251"
+              loading="lazy"
+            />
+            <img
+              src="assets/img/ingredient-5.webp"
+              alt="Lemon halves"
+              class="ingredients__img-5"
+              width="325"
+              height="296"
+              loading="lazy"
+            />
+            <img
+              src="assets/img/ingredient-4.webp"
+              alt="Rosemary leaves"
+              class="ingredients__img-4"
+              width="195"
+              height="320"
+              loading="lazy"
+            />
+            <img
+              src="assets/img/ingredient-3.webp"
+              alt="Salt crystals"
+              class="ingredients__img-3"
+              width="215"
+              height="574"
+              loading="lazy"
+            />
+            <img
+              src="assets/img/ingredient-2.webp"
+              alt="Black peppercorns"
+              class="ingredients__img-2"
+              width="245"
+              height="930"
+              loading="lazy"
+            />
+            <img
+              src="assets/img/ingredient-1.webp"
+              alt="Fresh raw T-bone steak meat"
+              class="ingredients__img-1"
+              width="630"
+              height="945"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!--==================== CONTACT SECTION ====================-->
+      <section class="contact section" id="contact">
+        <span class="section__subtitle">Order</span>
+        <h2 class="section__title">Contact Us</h2>
+
+        <div class="contact__container container grid">
+          <div class="contact__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63458.60909131292!2d106.96399449258679!3d-6.242228593632083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698e86e2e0b181%3A0x5e4103b38f0eadb9!2sWaroeng%20Steak%20%26%20Shake%20Juanda%20Bekasi!5e0!3m2!1sid!2sid!4v1784275953862!5m2!1sid!2sid"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="Waroeng Steak Juanda Bekasi Google Map Location"
+            ></iframe>
+          </div>
+
+          <div class="contact__content">
+            <div class="contact__info">
+              <i class="ri-chat-1-line contact__icon"></i>
+              <h3 class="contact__title">Social Media</h3>
+
+              <ul class="contact__social">
+                <li>
+                  <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    class="contact__link"
+                    aria-label="Follow Waroeng Steak on Instagram"
+                  >
+                    <i class="ri-instagram-line"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                    class="contact__link"
+                    aria-label="Follow Waroeng Steak on Facebook"
+                  >
+                    <i class="ri-facebook-circle-line"></i>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.tiktok.com/"
+                    target="_blank"
+                    class="contact__link"
+                    aria-label="Follow Waroeng Steak on TikTok"
+                  >
+                    <i class="ri-tiktok-line"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact__info">
+              <i class="ri-phone-line contact__icon"></i>
+              <h3 class="contact__title">Phone</h3>
+              <address class="contact__address">
+                <a href="tel: +62 812-3456-7890" target="_blank">
+                  +62 812-3456-7890
+                </a>
+              </address>
+            </div>
+            <div class="contact__info">
+              <i class="ri-draft-line contact__icon"></i>
+              <h3 class="contact__title">Reservasi</h3>
+              <address class="contact__address">
+                <a href="mailto: waroengsteak@example.com" target="_blank">
+                  waroengsteak@example.com
+                </a>
+              </address>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== RESERVATION SECTION ====================-->
+      <section class="reservation section" id="reservation">
+        <div class="reservation__container grid">
+          <div class="reservation__shadow"></div>
+          <img
+            src="assets/img/reservation-img.webp"
+            alt="Cozy restaurant dining table layout"
+            class="reservation__bg"
+            width="1440"
+            height="450"
+            loading="lazy"
+          />
+          <div class="reservation__content">
+            <div class="reservation__data">
+              <span class="section__subtitle">Reservasi</span>
+              <h2 class="section__title">Booking Meja</h2>
+            </div>
+            <a
+              href="https://api.whatsapp.com/send?phone=51123456789&text=Hello"
+              target="_blank"
+              class="button"
+            >
+              <span>Booking via WhatsApp</span>
+              <i class="ri-whatsapp-line"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+      <div class="footer__container container grid">
+        <div class="footer__data">
+          <h3 class="footer__title">Links</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="#home" class="footer__link">Home</a>
+            </li>
+            <li>
+              <a href="#about" class="footer__link">About</a>
+            </li>
+            <li>
+              <a href="#menu" class="footer__link">Menu</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__data">
+          <h3 class="footer__title">Lokasi</h3>
+          <address class="footer__address">
+            Jl. Insinyur H. Juanda No.189, <br />
+            Kota - Bekasi
+          </address>
+        </div>
+
+        <div class="footer__data">
+          <h3 class="footer__title">Jam Buka</h3>
+          <p
+            class="footer__address"
+            itemscope
+            itemtype="https://schema.org/LocalBusiness"
+          >
+            <span itemprop="openingHours" content="Mo-Sa 09:00-20:00"
+              >Senin - Minggu</span
+            >
+            <span itemprop="openingHours" content="Su 09:00-18:00"
+              >09.00 - 23.00</span
+            >
+          </p>
+        </div>
+
+        <div class="footer__data">
+          <a href="/" class="footer__logo">WaroengSteak</a>
+          <span class="footer__email">waroengsteak@example.com</span>
+        </div>
+      </div>
+      <small class="footer__copy"
+        >&#169; All Rights Reserved By WaroengSteak</small
+      >
+    </footer>
+
+    <!--========== SCROLL UP ==========-->
+    <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to top">
+      <i class="ri-arrow-up-line"></i>
+    </a>
+
+    <!--=============== SCROLLREVEAL - Insert link for animations ===============-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js" defer></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
